@@ -42,9 +42,5 @@ Get started with these amazing freebies!
 - 📄 [How to Build an LLM-Powered Data Analysis Agent?](https://www.projectpro.io/free-learning-resources/llm-data-analysis-agent-with-source-code)
 - 📄 [Agentic AI Interview Questions and Answers](https://www.projectpro.io/article/agentic-ai-interview-questions-and-answers/1127)
 
-## 💬 Contact Us  
-Have questions or suggestions, or you just want to check out our projects? Reach out to us:  
-👉 **Email**: care@projectpro.io  
-👉 **Check out our Website**: [https://www.projectpro.io/](https://www.projectpro.io/)  
 
 See you inside! 👋
