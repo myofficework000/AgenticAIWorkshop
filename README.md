@@ -1,4 +1,4 @@
-# <div align="center">⚡Welcome to the Agentic AI Repository!</div>
+# <div align="center"> Welcome to the Agentic AI Repository!</div>
 
 This repository is your one-stop resource for mastering Agentic AI, a domain of artificial intelligence that focuses on building autonomous AI agents. From understanding the foundational concepts to building industry-ready AI agents, this repository includes blogs, tutorials, and projects to guide you every step of the way. Let us get started!
 
